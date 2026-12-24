@@ -25,6 +25,7 @@ export const config = {
         email: 'subhayanmukherjee78@gmail.com',
         linkedin: 'https://www.linkedin.com/in/subhayan-mukherjee-0906b0274/',
         github: 'https://github.com/Templar121',
+        image: '/images/subhayan.png',
       },
       {
         id: 2,
@@ -34,6 +35,7 @@ export const config = {
         email: 'student2@university.edu',
         linkedin: 'https://linkedin.com/in/student2',
         github: 'https://github.com/student2',
+        image:'',
       },
       {
         id: 3,
@@ -43,6 +45,7 @@ export const config = {
         email: 'student3@university.edu',
         linkedin: 'https://linkedin.com/in/student3',
         github: 'https://github.com/student3',
+        image: '',
       },
       {
         id: 4,
@@ -52,6 +55,7 @@ export const config = {
         email: 'student4@university.edu',
         linkedin: 'https://linkedin.com/in/student4',
         github: 'https://github.com/student4',
+        image: '',
       },
     ],
 
@@ -63,6 +67,7 @@ export const config = {
       bio: 'Research interests include machine learning, astrophysics, computational methods, and data-driven approaches to scientific discovery.',
       email: 'supervisor@university.edu',
       linkedin: 'https://linkedin.com/in/supervisor',
+      image: '', 
     },
   },
 

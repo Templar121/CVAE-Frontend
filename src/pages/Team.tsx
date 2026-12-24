@@ -54,10 +54,18 @@ export default function Team() {
                 <div className="p-5 sm:p-8">
                   <div className="flex items-start space-x-4 sm:space-x-6">
                     <div className="relative flex-shrink-0">
-                      <div className="w-20 h-20 sm:w-28 sm:h-28 bg-gradient-to-br from-slate-700 to-teal-600 rounded-xl sm:rounded-2xl flex items-center justify-center shadow-lg">
-                        <span className="text-white text-2xl sm:text-4xl font-bold">
-                          {student.id}
-                        </span>
+                      <div className="w-20 h-20 sm:w-28 sm:h-28 bg-gradient-to-br from-slate-700 to-teal-600 rounded-xl sm:rounded-2xl flex items-center justify-center shadow-lg overflow-hidden">
+                        {student.image ? (
+                          <img
+                            src={student.image}
+                            alt={student.name}
+                            className="w-full h-full object-cover"
+                          />
+                        ) : (
+                          <span className="text-white text-2xl sm:text-4xl font-bold">
+                            {student.id}
+                          </span>
+                        )}
                       </div>
                       <div className="absolute -bottom-1 -right-1 sm:-bottom-2 sm:-right-2 w-6 h-6 sm:w-8 sm:h-8 bg-teal-500 rounded-full flex items-center justify-center border-2 sm:border-4 border-white">
                         <GraduationCap className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
@@ -127,10 +135,18 @@ export default function Team() {
               <div className="p-6 sm:p-10">
                 <div className="flex flex-col sm:flex-row items-center sm:items-start space-y-6 sm:space-y-0 sm:space-x-6 lg:space-x-8">
                   <div className="relative flex-shrink-0">
-                    <div className="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-slate-800 to-teal-600 rounded-2xl flex items-center justify-center shadow-2xl">
-                      <span className="text-white text-4xl sm:text-5xl font-bold">
-                        {config.team.supervisor.name.charAt(0)}
-                      </span>
+                    <div className="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-slate-800 to-teal-600 rounded-2xl flex items-center justify-center shadow-2xl overflow-hidden">
+                      {config.team.supervisor.image ? (
+                        <img
+                          src={config.team.supervisor.image}
+                          alt={config.team.supervisor.name}
+                          className="w-full h-full object-cover"
+                        />
+                      ) : (
+                        <span className="text-white text-4xl sm:text-5xl font-bold">
+                          {config.team.supervisor.name.charAt(0)}
+                        </span>
+                      )}
                     </div>
                     <div className="absolute -bottom-2 -right-2 sm:-bottom-3 sm:-right-3 w-8 h-8 sm:w-10 sm:h-10 bg-teal-600 rounded-full flex items-center justify-center border-2 sm:border-4 border-white shadow-lg">
                       <Users className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
@@ -209,7 +225,7 @@ export default function Team() {
               </div>
               <div className="text-center p-4 sm:p-5 bg-slate-50 rounded-xl">
                 <p className="text-xs sm:text-sm text-slate-500 uppercase tracking-wide mb-2">
-                  Year
+                  Session 
                 </p>
                 <p className="text-sm sm:text-lg font-semibold text-slate-900">
                   {config.project.year}
