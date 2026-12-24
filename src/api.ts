@@ -7,9 +7,13 @@ import type {
   HealthResponse,
 } from './types';
 
-// http://127.0.0.1:8000
-//https://cvae-api.onrender.com
-const API_BASE_URL = 'https://cvae-api.onrender.com';
+const rawApiBaseUrl = import.meta.env.VITE_API_BASE_URL;
+
+if (!rawApiBaseUrl) {
+  throw new Error('VITE_API_BASE_URL is missing. Check your .env file.');
+}
+
+const API_BASE_URL = rawApiBaseUrl.replace(/\/+$/, '');
 
 async function apiRequest<T>(
   endpoint: string,
