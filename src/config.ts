@@ -10,7 +10,7 @@ export const config = {
   institution: {
     name: 'MAKAUT',
     department: 'Artificial Intelligence & Machine Learning',
-    shortDepartment: 'CSE(AIML)',
+    shortDepartment: 'AIML',
     program: 'Bachelor of Technology',
     shortProgram: 'B.Tech',
   },
