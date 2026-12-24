@@ -1,2 +1,2 @@
-# Major Project Frontend
+# CVAE Frontend
 
