@@ -43,9 +43,9 @@ export const config = {
         rollNo: '10830622064',
         department: 'Artificial Intelligence & Machine Learning',
         email: 'student3@university.edu',
-        linkedin: 'https://linkedin.com/in/student3',
-        github: 'https://github.com/student3',
-        image: '',
+        linkedin: 'https://www.linkedin.com/in/anupam-roy-78723a377/',
+        github: 'https://github.com/Roy-Knight-Ai',
+        image: '/images/anupam.jpeg',
       },
       {
         id: 4,
